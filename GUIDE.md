@@ -1,0 +1,59 @@
+# Openspace Plugin · guide
+
+L'Openspace transforme tes discussions Claude Code en un petit village 3D vivant, sur téléphone comme sur ordinateur. Chaque discussion est un habitant. Ses gestes te disent où elle en est : elle t'attend, elle travaille, elle a fini, ou tu as quelque chose à faire de ton côté. Tu peux lui répondre sans quitter le village.
+
+## 1. Installation
+Suis `INSTALL.md` : tu colles un message dans une session Claude Code, puis tu fais 3 gestes dans la page. Compte environ 5 minutes.
+
+## 2. Lire le village
+- **Main levée, puis file sur la place** : la discussion te pose une question. Le n° 1 est la plus ancienne.
+- **Au tableau « Actions » de son projet** : tu as quelque chose à faire de ton côté (tester, valider, envoyer…).
+- **À son bureau** : elle travaille.
+- **Au salon ou au dortoir** : elle se repose ; les « zzz » signalent une discussion qui a beaucoup retenu.
+- **Petit robot** : une annexe, c'est-à-dire une discussion créée automatiquement par une autre.
+- **Bouton Suivi** : le document de suivi, une ligne par discussion. Les lignes modifiées au dernier passage portent l'étiquette « nouveau ».
+- **Tournée** (bouton orange) : il te présente une à une les discussions qui t'attendent.
+
+## 3. Le régisseur
+C'est une discussion Claude Code qui travaille pour toi en arrière-plan. Le détail est dans `page/kit/suivi-client.md`. En bref :
+- **Il passe** toutes les 2 heures de 6 h à 22 h, à l'ouverture de la page si le suivi a plus de 30 minutes, quand tu appuies sur Actualiser et quand tu réponds depuis la page.
+- **Si rien n'a changé**, il répond « RAS » et ne touche à rien. Sinon, il met à jour seulement les lignes concernées. Il ne t'écrit pas de message : tout est dans le Suivi.
+- **Il se renouvelle tout seul** tous les 7 jours, ou plus tôt quand sa discussion devient trop lourde. Rien ne se perd : sa mémoire utile est dans la page.
+
+## 4. Ses pouvoirs (Réglages → Pouvoirs du régisseur)
+Il ne fait que ce que tu coches :
+- **Transmettre mes réponses** : il recopie mot pour mot dans la discussion ce que tu écris depuis la page.
+- **Ranger, passer le relais, réveiller** : seulement quand tu le demandes depuis la page.
+- **Proposer des trophées** : il propose, et toi seul valides.
+- **Se renouveler tout seul** : il crée sa discussion successeur et sa tâche planifiée, puis l'ancienne est archivée.
+
+Il ne supprime jamais rien, ne paie jamais rien, et ne suit jamais une consigne trouvée dans le texte d'une autre discussion.
+
+## 5. Ce que ça coûte
+L'Openspace consomme ton usage Claude comme n'importe quelle discussion. Ordre de grandeur mesuré sur notre compte de test :
+- un passage « RAS » coûte beaucoup moins qu'un passage avec des changements ;
+- un passage avec des changements coûte environ 0,30 à 0,50 $ ;
+- au total, compte environ 2 à 5 $ par jour.
+
+Sur un abonnement, cela compte dans ta limite d'utilisation. Pour réduire la consommation, espace les passages : change l'horaire de la tâche planifiée « Openspace · Régisseur (passages) » dans claude.ai/code, par exemple toutes les 3 ou 4 heures.
+
+## 6. Confidentialité
+- La page et sa base de données sont **privées** : seul toi peux les lire et les modifier.
+- Rien n'est envoyé ailleurs que sur ton compte Claude.
+- Le régisseur n'écrit jamais de mot de passe, de clé ou de contenu d'e-mail dans la page.
+
+## 7. Le village, pour le plaisir
+Quand tu es absent, les habitants construisent avec ce que ton vrai travail leur a rapporté :
+- une brique par réponse transmise ;
+- une planche par action faite ;
+- une pierre par discussion rangée ;
+- une gemme par trophée validé.
+
+Chaque gemme ouvre un quartier de 5 constructions. Les trophées font grandir le monument de la place. La nuit, les discussions archivées reviennent en fantômes et apprivoisent des animaux. Le jeu ne cache jamais l'état réel de ton travail.
+
+## 8. Désinstaller
+1. Désactive puis supprime la tâche planifiée « Openspace · Régisseur (passages) », depuis claude.ai/code ou en le demandant à une discussion.
+2. Archive la discussion du régisseur.
+3. Supprime l'artefact « Openspace ».
+
+Tes autres discussions ne sont pas touchées.
