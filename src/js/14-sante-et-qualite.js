@@ -1,0 +1,14 @@
+/* ---------- P0 : santé du régisseur, qualité graphique ---------- */
+function santeHtml(){const r=REGI||{},maj=STATE&&STATE.maj?Date.parse(STATE.maj):0,age=maj?Math.round((Date.now()-maj)/6e4):null,J=r.jours||{},k=d=>new Date(Date.now()-d*864e5).toISOString().slice(0,10),today=+J[k(0)]||0,yest=+J[k(1)]||0,vals=Object.values(J).map(Number).filter(x=>x>0),moy=vals.length?vals.reduce((a,b)=>a+b,0)/vals.length:0;
+  const ok=age!=null&&age<240,err=(STATE&&STATE.erreurs)||(r.dernier&&r.dernier.erreur)||'';const f=x=>x.toFixed(2).replace('.',',')+' $';
+  return `<h4>Santé du régisseur</h4><div class="dst ${ok&&!err?'ok':''}" style="${ok&&!err?'':'background:#fde3d9'}">${age==null?'Pas encore de passage complet.':`Dernier passage complet il y a ${age<60?age+' min':Math.round(age/60)+' h'}.`}${err?' Erreur signalée : '+esc(String(err).slice(0,160)):''}${!ok&&age!=null?' Plus de 4 h sans passage complet : appuie sur Actualiser ; si rien ne bouge, ouvre sa discussion.':''}</div>
+   <p class="note">Coût d’usage estimé : aujourd’hui ${f(today)} · hier ${f(yest)}${vals.length?` · moyenne ${f(moy)} par jour, soit environ ${f(moy*30)} par mois`:''}. Mesuré par le régisseur sur sa propre consommation.</p>`}
+function santeAlert(){const maj=STATE&&STATE.maj?Date.parse(STATE.maj):0,h=new Date().getHours();if(!maj||h<7||h>22)return;const b=$('set');if(!b)return;const bad=Date.now()-maj>4*36e5;b.classList.toggle('warn',bad);if(bad&&!santeAlert.done){santeAlert.done=1;toast('Le régisseur n’a pas fait de passage complet depuis plus de 4 h : regarde Réglages → Santé du régisseur.')}}
+setInterval(santeAlert,60000);setTimeout(santeAlert,8000);
+window.__os={openConseil:(c)=>openConseil(c),openSettings:()=>openSettings(),openGroups:()=>openGroups(),openWorld:()=>openWorld(),openGalerie:()=>openGalerie(),vilGo:(id)=>vilGo(id),version:OS_VERSION};
+function setQual(q){if(!['eco','std','beau'].includes(q)||q===QUAL)return;QUAL=q;R.setPixelRatio(Math.min(devicePixelRatio,q==='eco'?1:q==='std'?1.5:2));R.shadowMap.enabled=q!=='eco';sun.castShadow=q!=='eco';sun.shadow.mapSize.set(q==='beau'?4096:PHONE?1024:2048,q==='beau'?4096:PHONE?1024:2048);if(sun.shadow.map){sun.shadow.map.dispose();sun.shadow.map=null}
+  scene.traverse(m=>{if(m.material){(Array.isArray(m.material)?m.material:[m.material]).forEach(x=>x.needsUpdate=true)}});buildWorld();openSettings();toast('Qualité : '+({eco:'Économie',std:'Standard',beau:'Beau'})[q]+'.')}
+let FPS={n:0,t0:performance.now(),v:0};(function fpsLoop(){FPS.n++;const n=performance.now();if(n-FPS.t0>2000){FPS.v=Math.round(FPS.n*1000/(n-FPS.t0));FPS.n=0;FPS.t0=n;fpsShow()}requestAnimationFrame(fpsLoop)})();
+function fpsShow(){const e=$('fpsN');if(e&&FPS.v)e.textContent=`Fluidité mesurée : ${FPS.v} images par seconde${FPS.v<24?' · passe en Économie si ça saccade':''}.`}
+
+

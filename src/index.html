@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Openspace</title>
+<link rel="icon" type="image/png" href="img/logo.png">
+<meta name="claude:search" content="Interface 3D vivante où chaque conversation Claude Code est un personnage dans un campus ou sur une île : il travaille à son bureau, lève la main puis fait la file devant toi pour une question, attend au tableau des actions de son bâtiment, se repose au salon ou au dortoir. On se déplace au clavier ou au toucher, on clique un personnage pour lire où il en est et ouvrir sa discussion.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/openspace.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><img src="img/logo.png" alt=""><div><h1>Openspace</h1><span id="src"><i></i>Exemple : en attente des données du régisseur</span></div></div>
+  <div class="counts" id="counts"></div>
+  <div class="acts"><button class="b" id="ref" hidden>Actualiser</button><button class="b" id="lst">Suivi</button><button class="b" id="set">Réglages</button></div>
+</header>
+
+<div id="stage">
+  <canvas id="cv" aria-label="Monde 3D animé"></canvas>
+  <div id="ov"></div>
+  <div id="load">Construction du monde…</div>
+  <div class="row" id="views"></div>
+  <div id="cap" role="status"></div>
+  <div id="feed" aria-live="polite"></div>
+  <div class="row" id="sim">
+    <button class="b p" id="next">Prochain qui m'attend</button>
+    <button class="b" id="home" hidden>Retour au comptoir</button>
+    <button class="b" id="light">Lumière : heure réelle</button>
+    <button class="b t" id="race">Course folle</button>
+  </div>
+  <div class="hint">Flèches ou ZQSD pour te déplacer · E pour parler · clic au sol pour marcher</div>
+  <nav id="qbar" aria-label="Actions rapides">
+    <button id="qQ"><i>!</i>Questions<b></b></button>
+    <button id="qT"><i>✓</i>À faire<b></b></button>
+    <button id="qTour"><i>→</i>Tournée</button>
+    <button id="qL"><i>☰</i>Suivi</button>
+    <button id="qM"><i>…</i>Plus</button>
+  </nav>
+  <button class="b t" id="troB" hidden>Un trophée à valider</button>
+  <div id="radial" hidden></div>
+  <div id="pal" class="ovl" role="dialog" aria-label="Aller à" hidden><div class="box"><input id="palIn" placeholder="Une discussion, une vue, une action…" aria-label="Chercher" autocomplete="off"><div id="palR"></div></div></div>
+  <div id="help" class="ovl" role="dialog" aria-label="Raccourcis clavier" hidden><div class="box"></div></div>
+  <div id="more" class="ovl" role="dialog" aria-label="Plus d'actions" hidden><div class="box"></div></div>
+  <div id="list" role="dialog" aria-label="Liste des discussions"></div>
+  <aside id="panel" aria-live="polite"></aside>
+  <div id="toast" role="status"></div>
+</div>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/openspace.js"></script>
+<div id="wmap" hidden><div class="wb" role="dialog" aria-label="Carte du monde"></div></div><div id="wfade"></div>
+</body>
+</html>
