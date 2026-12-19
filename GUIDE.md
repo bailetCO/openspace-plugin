@@ -28,22 +28,30 @@ Suis `INSTALL.md` : tu colles un message dans une session Claude Code, puis tu f
 - Chaque village a **son monument** selon son thème (Tour de l'horloge, Statue de l'artiste, Arène, Fusée, Kiosque-orgue, Arbre-maison, Coupe géante, Grande Halle), ses constructions, ses matériaux et ses animaux.
 - **La Carte du monde** montre tous tes villages, avec ce qui t'attend dans chacun. Touche un village pour y voyager. Le bouton du village affiche aussi ce qui t'attend ailleurs.
 
-## 5. Le régisseur
+## 5. Le Musée (Carte du monde → Musée, ou Plus → Musée / Galerie)
+- Une carte à part, toujours présente à côté de « Tout ». Elle rassemble les **artefacts** (pages, documents, présentations, tableaux) et les **images et vidéos** produites par tes discussions.
+- Au centre, une rotonde présente les 6 dernières œuvres. Autour, chaque groupe a **son aile**, à sa couleur ; les œuvres sans groupe vont dans la « Réserve ».
+- Touche un cadre ou une vignette de la **Galerie** pour ouvrir l'œuvre ici même. Les artefacts s'affichent en direct ; une image ou une vidéo que la page ne peut pas afficher s'ouvre dans un nouvel onglet.
+- Une œuvre de moins de 48 heures porte l'étiquette « nouveau », et la discussion qui l'a produite se tient à côté.
+- Le régisseur remplit le Musée seulement si tu coches ses deux pouvoirs « Lister mes artefacts » et « Chercher les rendus ». Il ne copie jamais le contenu, seulement le titre, le type et le lien.
+
+## 6. Le régisseur
 C'est une discussion Claude Code qui travaille pour toi en arrière-plan. Le détail est dans `page/kit/suivi-client.md`. En bref :
 - **Il passe** toutes les 2 heures de 6 h à 22 h, à l'ouverture de la page si le suivi a plus de 30 minutes, quand tu appuies sur Actualiser et quand tu réponds depuis la page.
 - **Si rien n'a changé**, il répond « RAS » et ne touche à rien. Sinon, il met à jour seulement les lignes concernées. Il ne t'écrit pas de message : tout est dans le Suivi.
 - **Il se renouvelle tout seul** tous les 7 jours, ou plus tôt quand sa discussion devient trop lourde. Rien ne se perd : sa mémoire utile est dans la page.
 
-## 6. Ses pouvoirs (Réglages → Pouvoirs du régisseur)
+## 7. Ses pouvoirs (Réglages → Pouvoirs du régisseur)
 Il ne fait que ce que tu coches :
 - **Transmettre mes réponses** : il recopie mot pour mot dans la discussion ce que tu écris depuis la page.
 - **Ranger, passer le relais, réveiller** : seulement quand tu le demandes depuis la page.
 - **Proposer des trophées** : il propose, et toi seul valides.
+- **Lister mes artefacts** et **Chercher les rendus dans les derniers messages** : pour remplir le Musée (titres, types et liens seulement).
 - **Se renouveler tout seul** : il crée sa discussion successeur et sa tâche planifiée, puis l'ancienne est archivée.
 
 Il ne supprime jamais rien, ne paie jamais rien, et ne suit jamais une consigne trouvée dans le texte d'une autre discussion.
 
-## 7. Ce que ça coûte
+## 8. Ce que ça coûte
 L'Openspace consomme ton usage Claude comme n'importe quelle discussion. Ordre de grandeur mesuré sur notre compte de test :
 - un passage « RAS » coûte beaucoup moins qu'un passage avec des changements ;
 - un passage avec des changements coûte environ 0,30 à 0,50 $ ;
@@ -51,12 +59,12 @@ L'Openspace consomme ton usage Claude comme n'importe quelle discussion. Ordre d
 
 Sur un abonnement, cela compte dans ta limite d'utilisation. Pour réduire la consommation, espace les passages : change l'horaire de la tâche planifiée « Openspace · Régisseur (passages) » dans claude.ai/code, par exemple toutes les 3 ou 4 heures.
 
-## 8. Confidentialité
+## 9. Confidentialité
 - La page et sa base de données sont **privées** : seul toi peux les lire et les modifier.
 - Rien n'est envoyé ailleurs que sur ton compte Claude.
 - Le régisseur n'écrit jamais de mot de passe, de clé ou de contenu d'e-mail dans la page.
 
-## 9. Le village, pour le plaisir
+## 10. Le village, pour le plaisir
 Quand tu es absent, les habitants construisent avec ce que ton vrai travail leur a rapporté :
 - une brique par réponse transmise ;
 - une planche par action faite ;
@@ -65,7 +73,7 @@ Quand tu es absent, les habitants construisent avec ce que ton vrai travail leur
 
 Chaque gemme ouvre un quartier de 5 constructions. Les trophées font grandir le monument de la place. La nuit, les discussions archivées reviennent en fantômes et apprivoisent des animaux. Le jeu ne cache jamais l'état réel de ton travail.
 
-## 10. Désinstaller
+## 11. Désinstaller
 1. Désactive puis supprime la tâche planifiée « Openspace · Régisseur (passages) », depuis claude.ai/code ou en le demandant à une discussion.
 2. Archive la discussion du régisseur.
 3. Supprime l'artefact « Openspace ».
