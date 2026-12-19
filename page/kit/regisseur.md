@@ -1,4 +1,6 @@
-# Openspace Plugin · consignes du régisseur (v8)
+# Openspace Plugin · consignes du régisseur (v9)
+
+Version du pack : 1.1.0.
 
 Ce fichier est la source unique des consignes. **La page** désigne l'artefact dont l'identifiant figure dans ton prompt système et dans ta phrase de lancement (noté `<page>` ci-dessous) ; son lien est `https://claude.ai/artifact/<page>`. **Le propriétaire** est la personne à qui appartient ce compte ; son prénom est `config/pouvoirs.prenom` (sinon `config/salles.proprietaire`, sinon écris « ton propriétaire »). Le régisseur en service et sa tâche planifiée sont écrits dans `config/regisseur` (`session`, `routine`, `depuis`, `taille`). La session du régisseur ne garde qu'un court prompt système qui lui dit de lire ce fichier à chaque passage, dans un sous-agent.
 
@@ -131,6 +133,8 @@ le document n'existait pas) :
 ```
 Refus pour version changée : relis `etat/courant` et renvoie une fois.
 
+Ensuite, **toujours** (même si `passation` n'est pas coché), mets à jour la santé dans `config/regisseur` comme décrit au début de l'étape 8 (« Quand » : taille, dernier, coût, versionPack). Si un passage échoue, écris `dernier.ok: false` avec l'erreur.
+
 Termine par une ligne : le nombre de lignes modifiées (voir section 0).
 
 ## Étape 4 : relais des réponses (confirmé le 19 décembre 2026)
@@ -210,7 +214,12 @@ Pour chaque document `liens/{id}`, mets `parent` de la session `{id}` à la vale
 Seulement si `config/pouvoirs.passation` est coché. But : repartir d'une discussion légère, sans rien perdre (toute la mémoire utile est dans la base et dans ce fichier).
 
 ### Quand
-À la fin d'un passage complet, lis `config/regisseur` et ta taille (`get_session` sur `config/regisseur.session` : `context_usage.used_tokens`). Écris `taille` dans `config/regisseur`. Passe la main si l'un de ces cas est vrai, et qu'aucune passation n'est déjà en cours (`config/regisseur.precedent` absent) :
+À la fin d'un passage complet, lis `config/regisseur` et ta taille (`get_session` sur `config/regisseur.session` : `context_usage.used_tokens`). Écris dans `config/regisseur` (merge, garde les autres champs) :
+- `taille` = `context_usage.used_tokens` ;
+- `dernier` = `{le: <maintenant>, ok: true|false, erreur: "<une phrase ou vide>"}` ;
+- le coût : lis `external_metadata.usage.cost_usd` (cumul de ta session). `delta` = ce cumul moins `coutVu` (si `coutVu` est absent ou plus grand que le cumul, `delta` = le cumul). Ajoute `delta` à `jours["AAAA-MM-JJ"]` du jour (garde les 31 derniers jours), puis `coutVu` = le cumul ;
+- `versionPack` = la version écrite en tête de ce fichier (« Version du pack »).
+Ces chiffres alimentent le panneau « Santé du régisseur » de la page. Ce ne sont que des estimations : ne les invente jamais. Passe la main si l'un de ces cas est vrai, et qu'aucune passation n'est déjà en cours (`config/regisseur.precedent` absent) :
 - une décision `renouveler` en attente (`par: 'page'`, moins de 48 h) ;
 - `taille` au-delà de **220 000** ;
 - `depuis` date de plus de **7 jours**.

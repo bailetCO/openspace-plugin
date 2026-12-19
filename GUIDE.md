@@ -65,12 +65,17 @@ L'Openspace consomme ton usage Claude comme n'importe quelle discussion. Ordre d
 
 Sur un abonnement, cela compte dans ta limite d'utilisation. Pour réduire la consommation, espace les passages : change l'horaire de la tâche planifiée « Openspace · Régisseur (passages) » dans claude.ai/code, par exemple toutes les 3 ou 4 heures.
 
-## 9. Confidentialité
+## 9. Santé, qualité et mises à jour
+- **Réglages → Santé du régisseur** : l'heure de son dernier passage complet, les erreurs éventuelles et son coût d'usage estimé (aujourd'hui, hier, moyenne par jour et par mois). Le bouton Réglages s'entoure de rouge si aucun passage complet n'a eu lieu depuis 4 heures en journée.
+- **Réglages → Qualité graphique** : Économie (sans ombres, réglée d'office sur téléphone), Standard ou Beau. La page affiche la fluidité mesurée.
+- **Mettre à jour** : suis `UPDATE.md`. La page et les consignes du régisseur sont remplacées ; tes villages, groupes, Musée, pouvoirs et trophées sont conservés. La version installée s'affiche dans Réglages.
+
+## 10. Confidentialité
 - La page et sa base de données sont **privées** : seul toi peux les lire et les modifier.
 - Rien n'est envoyé ailleurs que sur ton compte Claude.
 - Le régisseur n'écrit jamais de mot de passe, de clé ou de contenu d'e-mail dans la page.
 
-## 10. Le village, pour le plaisir
+## 11. Le village, pour le plaisir
 Quand tu es absent, les habitants construisent avec ce que ton vrai travail leur a rapporté :
 - une brique par réponse transmise ;
 - une planche par action faite ;
@@ -79,7 +84,7 @@ Quand tu es absent, les habitants construisent avec ce que ton vrai travail leur
 
 Chaque gemme ouvre un quartier de 5 constructions. Les trophées font grandir le monument de la place. La nuit, les discussions archivées reviennent en fantômes et apprivoisent des animaux. Le jeu ne cache jamais l'état réel de ton travail.
 
-## 11. Désinstaller
+## 12. Désinstaller
 1. Désactive puis supprime la tâche planifiée « Openspace · Régisseur (passages) », depuis claude.ai/code ou en le demandant à une discussion.
 2. Archive la discussion du régisseur.
 3. Supprime l'artefact « Openspace ».
