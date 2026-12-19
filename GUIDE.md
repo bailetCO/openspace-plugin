@@ -24,7 +24,13 @@ Suis `INSTALL.md` : tu colles un message dans une session Claude Code, puis tu f
 ## 4. Tes villages (bouton ★ en haut à gauche, ou Plus → Carte du monde)
 - **★ Tout** rassemble toutes tes discussions et porte le monument le plus prestigieux.
 - **+ Nouveau village** : un nom, un thème (Travail, Créations, Jeux, Sciences et tech, Musique, Nature, Sport, Commerce), une carte, un style et les groupes à y mettre. Un groupe peut être dans plusieurs villages.
-- **6 cartes** : Campus central, Parc technologique, Vieille faculté, Île principale, Archipel et port, Île volcanique. Chaque village tire sa propre disposition.
+- **6 cartes**, chacune avec son décor vivant, de jour comme de nuit. Chaque village tire sa propre disposition.
+  - **Campus central** : fanions aux couleurs de tes groupes autour de la place.
+  - **Parc technologique** : tours vitrées dont les fenêtres s'allument la nuit, éoliennes, monorail qui fait le tour du parc, drones, panneaux solaires, dômes de données, bornes lumineuses.
+  - **Vieille faculté** : bâtiments de brique couverts de lierre et fenêtres éclairées le soir, tour de l'horloge à l'heure réelle avec sa cloche, cloître et sa fontaine, bibliothèque à colonnes, arbres d'automne, bustes, vélos.
+  - **Île principale** : mouettes et voilier au large.
+  - **Archipel et port** : îlots reliés par des ponts de corde, phare dont le faisceau balaie la mer la nuit, port avec ses bateaux amarrés, bouées clignotantes, mouettes, voiliers.
+  - **Île volcanique** : volcan fumant au cratère de lave, coulée de lave, falaises et cascades, sources chaudes qui fument, jungle, roches noires, torches qui vacillent.
 - Chaque village a **son monument** selon son thème (Tour de l'horloge, Statue de l'artiste, Arène, Fusée, Kiosque-orgue, Arbre-maison, Coupe géante, Grande Halle), ses constructions, ses matériaux et ses animaux.
 - **La Carte du monde** montre tous tes villages, avec ce qui t'attend dans chacun. Touche un village pour y voyager. Le bouton du village affiche aussi ce qui t'attend ailleurs.
 
