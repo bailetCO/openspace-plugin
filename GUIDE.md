@@ -75,6 +75,7 @@ Sur un abonnement, cela compte dans ta limite d'utilisation. Pour réduire la co
 
 ## 10. Santé, qualité et mises à jour
 - **Réglages → Santé du régisseur** : l'heure de son dernier passage complet, les erreurs éventuelles et son coût d'usage estimé (aujourd'hui, hier, moyenne par jour et par mois). Le bouton Réglages s'entoure de rouge si aucun passage complet n'a eu lieu depuis 4 heures en journée.
+- **Réglages → Langue · Language** : la page suit la langue de ton navigateur (français ou anglais) ; tu la changes à tout moment dans Réglages → Langue · Language. Le régisseur écrit alors ses résumés, notes de passation, fiches et comptes rendus dans cette langue.
 - **Réglages → Qualité graphique** : Économie (sans ombres, réglée d'office sur téléphone), Standard ou Beau. La page affiche la fluidité mesurée.
 - **Sauvegarder** : Réglages → Sauvegarde → « Sauvegarder mes réglages » télécharge un fichier avec tes groupes, villages, Musée, trophées, fiches, objectifs et notes. « Restaurer une sauvegarde » les rétablit (après un résumé et une confirmation). Tes pouvoirs n'y sont pas : tu les recoches après une restauration.
 - **Mettre à jour** : suis `UPDATE.md`. La page et les consignes du régisseur sont remplacées ; tes villages, groupes, Musée, pouvoirs et trophées sont conservés. La version installée s'affiche dans Réglages.

@@ -12,7 +12,7 @@ AG.filter(a=>a.st==='todo').forEach((a,i)=>a.tAt=NOW-((i*37)%11+1)*3600000-i*600
 {const j=AG.find(a=>a.s==='Prompts auto');if(j)j.ctx=86;const k=AG.find(a=>a.s==='Cartes Noël');if(k)k.ctx=78;const w=AG.find(a=>a.s==='5 idées');if(w)w.st='work';const h=AG.find(a=>a.s==='Histoire Saint-Barth');if(h){h.st='work'}}}sampleInit();
 const isLive=id=>AG.some(a=>a.id===id);const findAny=id=>AG.find(a=>a.id===id)||ARCH.find(a=>a.id===id);
 function descLive(id){let n=0;for(const k of [...AG,...ARCH].filter(a=>a.p===id)){if(isLive(k.id))n++;n+=descLive(k.id)}return n}
-const hhmm=t=>new Date(t).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});
+const hhmm=t=>new Date(t).toLocaleTimeString(LOC(),{hour:'2-digit',minute:'2-digit'});
 const since=t=>{const m=Math.max(1,Math.round((Date.now()-t)/60000));return m<60?m+' min':m<2880?Math.round(m/60)+' h':Math.round(m/1440)+' j'};
 const hash=s=>{let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))|0;return Math.abs(h)};
 const WORLDS={campus:{nom:'Campus',sous:'Bâtiments vitrés autour d\'une grande place'},ile:{nom:'Île',sous:'Village de bois, feu de camp et phare'}};
@@ -22,7 +22,7 @@ if(!window.THREE){$('load').textContent='La bibliothèque 3D n\'a pas pu se char
 else{
 const V=(x,y,z)=>new THREE.Vector3(x,y,z);
 const cv=$('cv'),ov=$('ov'),stage=$('stage');
-const OS_VERSION='1.2.1';const PHONE=matchMedia('(pointer:coarse)').matches||innerWidth<700;let QUAL=PHONE?'eco':'std';
+const OS_VERSION='1.3.0';const PHONE=matchMedia('(pointer:coarse)').matches||innerWidth<700;let QUAL=PHONE?'eco':'std';
 const R=new THREE.WebGLRenderer({canvas:cv,antialias:!PHONE});R.setPixelRatio(Math.min(devicePixelRatio,QUAL==='eco'?1:1.5));R.shadowMap.enabled=QUAL!=='eco';R.shadowMap.type=THREE.PCFSoftShadowMap;
 const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,1,.1,600);
 const hemi=new THREE.HemisphereLight(0xfff3e0,0x6a5a7a,.55);scene.add(hemi);
@@ -52,7 +52,7 @@ const TX={
 };
 const rep=(t,x,y)=>{const c=t.clone();c.needsUpdate=true;c.repeat.set(x,y);return c};
 function rr(g,x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath()}
-function sign(text,bg,fg,w){const c=document.createElement('canvas');c.width=512;c.height=128;const g=c.getContext('2d');g.fillStyle=bg;rr(g,6,6,500,116,30);g.fill();g.lineWidth=8;g.strokeStyle='rgba(42,34,56,.85)';g.stroke();
+function sign(text,bg,fg,w){text=tr(text);const c=document.createElement('canvas');c.width=512;c.height=128;const g=c.getContext('2d');g.fillStyle=bg;rr(g,6,6,500,116,30);g.fill();g.lineWidth=8;g.strokeStyle='rgba(42,34,56,.85)';g.stroke();
   let fs=64;g.font=`600 ${fs}px Fredoka, Nunito, sans-serif`;while(g.measureText(text).width>440&&fs>28){fs-=4;g.font=`600 ${fs}px Fredoka, Nunito, sans-serif`}
   g.fillStyle=fg;g.textAlign='center';g.textBaseline='middle';g.fillText(text,256,70);const t=new THREE.CanvasTexture(c);t.anisotropy=4;
   return new THREE.Mesh(new THREE.PlaneGeometry(w,w/4),new THREE.MeshBasicMaterial({map:t,transparent:true}))}

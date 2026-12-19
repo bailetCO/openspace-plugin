@@ -16,7 +16,7 @@ function applyState(d){if(!d||!Array.isArray(d.sessions))return;STATE=d;if(apply
   if(LIVE&&CURV==='tout'){const was=new Set(old.keys());nA.forEach(a=>{if(!was.has(a.id)){const pa=a.p&&nA.find(x=>x.id===a.p);feed(pa?`Nouvelle recrue : « ${a.s} » prend la relève de « ${pa.s} ».`:`Nouvelle discussion : « ${a.s} ».`)}})}
   nA.sort((x,y)=>x.id<y.id?-1:1);ALLAG=nA.slice();ARCHALL=nR.slice();vilFilter();
   const first=!LIVE;LIVE=true;const tm2=new Date(d.maj);
-  setSrc(`Données réelles · régisseur passé ${isNaN(tm2)?'récemment':'le '+tm2.toLocaleDateString('fr-FR',{day:'numeric',month:'short'})+' à '+tm2.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})}${d.erreurs?' · '+d.erreurs:''}`,true);
+  setSrc(`Données réelles · régisseur passé ${isNaN(tm2)?'récemment':(LANG==='fr'?'le ':'on ')+tm2.toLocaleDateString(LOC(),{day:'numeric',month:'short'})+(LANG==='fr'?' à ':' at ')+tm2.toLocaleTimeString(LOC(),{hour:'2-digit',minute:'2-digit'})}${d.erreurs?' · '+d.erreurs:''}`,true);
   if(world){if(first||sig()!==WSIG){buildWorld(!first);if(first)feed('Tes vraies discussions sont arrivées.')}else{sync();counts();if($('list').classList.contains('on'))drawList();refreshPanel()}}else counts()}
 async function live(){if(!window.claude?.use)return;DB=await claude.use('db');if(!DB)return;const tm=setTimeout(()=>setSrc('La base ne répond pas encore : exemple affiché.'),10000);
   DB.doc('etat/courant').onSnapshot(s=>{if(!s.metadata.fromCache)clearTimeout(tm);if(!s.exists){if(!s.metadata.fromCache)setSrc('En attente du premier passage du régisseur : exemple affiché.');return}applyState.srv=!s.metadata.fromCache;applyState(s.data());refBtn()},()=>{clearTimeout(tm);setSrc('Données réelles indisponibles : exemple affiché.')});

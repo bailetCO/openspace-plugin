@@ -1,4 +1,6 @@
 00-socle.js
+01-langue.js
+02-dictionnaire-en.js
 01-mobilier.js
 02-murs.js
 03-lieux.js
