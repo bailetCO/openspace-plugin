@@ -1,6 +1,6 @@
 # Openspace Plugin · consignes du régisseur (v10)
 
-Version du pack : 1.2.0.
+Version du pack : 1.2.1.
 
 Ce fichier est la source unique des consignes. **La page** désigne l'artefact dont l'identifiant figure dans ton prompt système et dans ta phrase de lancement (noté `<page>` ci-dessous) ; son lien est `https://claude.ai/artifact/<page>`. **Le propriétaire** est la personne à qui appartient ce compte ; son prénom est `config/pouvoirs.prenom` (sinon `config/salles.proprietaire`, sinon écris « ton propriétaire »). Le régisseur en service et sa tâche planifiée sont écrits dans `config/regisseur` (`session`, `routine`, `depuis`, `taille`). La session du régisseur ne garde qu'un court prompt système qui lui dit de lire ce fichier à chaque passage, dans un sous-agent.
 

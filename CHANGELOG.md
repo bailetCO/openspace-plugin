@@ -1,5 +1,9 @@
 # Nouveautés
 
+## 1.2.1
+- Sauvegarde et restauration des réglages (Réglages → Sauvegarde).
+- Tests automatiques avec une base simulée.
+
 ## 1.2.0
 - La Salle du Conseil : fiches de méthodes par groupe, Conseil sur un sujet (6 groupes au plus), réunion animée, compte rendu avec réponses du propriétaire aux questions ouvertes, diffusion aux participants, « Envoyer à… » pour partager une fiche.
 - Deux pouvoirs : « Tenir les fiches et réunir le Conseil », « Lire les dépôts des projets ».
