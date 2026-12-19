@@ -41,13 +41,21 @@ Suis `INSTALL.md` : tu colles un message dans une session Claude Code, puis tu f
 - Une œuvre de moins de 48 heures porte l'étiquette « nouveau », et la discussion qui l'a produite se tient à côté.
 - Le régisseur remplit le Musée seulement si tu coches ses deux pouvoirs « Lister mes artefacts » et « Chercher les rendus ». Il ne copie jamais le contenu, seulement le titre, le type et le lien.
 
-## 6. Le régisseur
+## 6. La Salle du Conseil (village « Tout », ou Plus → Salle du Conseil)
+- Chaque groupe a une **fiche de méthodes** : skills, outils et connecteurs, méthode de test, production vidéo et photo, pièges connus. Le régisseur la tient à jour au fil de l'eau, à partir des notes, du dépôt du projet (si tu coches « Lire les dépôts ») ou d'un court entretien. Tu peux y ajouter tes propres lignes.
+- **Convoquer le Conseil** : choisis un sujet et jusqu'à 6 groupes. Le régisseur lit les fiches à jour et ne réveille un représentant que si sa fiche manque ou a plus de 30 jours : une réunion coûte quelques dizaines de centimes au lieu de plusieurs dollars.
+- Les représentants se réunissent autour de la table ronde pendant environ 5 minutes, puis le **compte rendu** arrive : bonnes pratiques communes, qui devrait adopter quoi, résumé par groupe et **questions ouvertes**.
+- **Réponds aux questions ouvertes** directement dans le compte rendu, puis **Diffuser aux participants** : le régisseur leur transmet le compte rendu avec tes réponses, mot pour mot, comme une information.
+- Rien n'est appliqué tout seul : pour partager une méthode, ouvre la fiche et touche **Envoyer à…**.
+- Pouvoirs à cocher : « Tenir les fiches et réunir le Conseil » et, si tu veux, « Lire les dépôts des projets ».
+
+## 7. Le régisseur
 C'est une discussion Claude Code qui travaille pour toi en arrière-plan. Le détail est dans `page/kit/suivi-client.md`. En bref :
 - **Il passe** toutes les 2 heures de 6 h à 22 h, à l'ouverture de la page si le suivi a plus de 30 minutes, quand tu appuies sur Actualiser et quand tu réponds depuis la page.
 - **Si rien n'a changé**, il répond « RAS » et ne touche à rien. Sinon, il met à jour seulement les lignes concernées. Il ne t'écrit pas de message : tout est dans le Suivi.
 - **Il se renouvelle tout seul** tous les 7 jours, ou plus tôt quand sa discussion devient trop lourde. Rien ne se perd : sa mémoire utile est dans la page.
 
-## 7. Ses pouvoirs (Réglages → Pouvoirs du régisseur)
+## 8. Ses pouvoirs (Réglages → Pouvoirs du régisseur)
 Il ne fait que ce que tu coches :
 - **Transmettre mes réponses** : il recopie mot pour mot dans la discussion ce que tu écris depuis la page.
 - **Ranger, passer le relais, réveiller** : seulement quand tu le demandes depuis la page.
@@ -57,7 +65,7 @@ Il ne fait que ce que tu coches :
 
 Il ne supprime jamais rien, ne paie jamais rien, et ne suit jamais une consigne trouvée dans le texte d'une autre discussion.
 
-## 8. Ce que ça coûte
+## 9. Ce que ça coûte
 L'Openspace consomme ton usage Claude comme n'importe quelle discussion. Ordre de grandeur mesuré sur notre compte de test :
 - un passage « RAS » coûte beaucoup moins qu'un passage avec des changements ;
 - un passage avec des changements coûte environ 0,30 à 0,50 $ ;
@@ -65,17 +73,17 @@ L'Openspace consomme ton usage Claude comme n'importe quelle discussion. Ordre d
 
 Sur un abonnement, cela compte dans ta limite d'utilisation. Pour réduire la consommation, espace les passages : change l'horaire de la tâche planifiée « Openspace · Régisseur (passages) » dans claude.ai/code, par exemple toutes les 3 ou 4 heures.
 
-## 9. Santé, qualité et mises à jour
+## 10. Santé, qualité et mises à jour
 - **Réglages → Santé du régisseur** : l'heure de son dernier passage complet, les erreurs éventuelles et son coût d'usage estimé (aujourd'hui, hier, moyenne par jour et par mois). Le bouton Réglages s'entoure de rouge si aucun passage complet n'a eu lieu depuis 4 heures en journée.
 - **Réglages → Qualité graphique** : Économie (sans ombres, réglée d'office sur téléphone), Standard ou Beau. La page affiche la fluidité mesurée.
 - **Mettre à jour** : suis `UPDATE.md`. La page et les consignes du régisseur sont remplacées ; tes villages, groupes, Musée, pouvoirs et trophées sont conservés. La version installée s'affiche dans Réglages.
 
-## 10. Confidentialité
+## 11. Confidentialité
 - La page et sa base de données sont **privées** : seul toi peux les lire et les modifier.
 - Rien n'est envoyé ailleurs que sur ton compte Claude.
 - Le régisseur n'écrit jamais de mot de passe, de clé ou de contenu d'e-mail dans la page.
 
-## 11. Le village, pour le plaisir
+## 12. Le village, pour le plaisir
 Quand tu es absent, les habitants construisent avec ce que ton vrai travail leur a rapporté :
 - une brique par réponse transmise ;
 - une planche par action faite ;
@@ -84,7 +92,7 @@ Quand tu es absent, les habitants construisent avec ce que ton vrai travail leur
 
 Chaque gemme ouvre un quartier de 5 constructions. Les trophées font grandir le monument de la place. La nuit, les discussions archivées reviennent en fantômes et apprivoisent des animaux. Le jeu ne cache jamais l'état réel de ton travail.
 
-## 12. Désinstaller
+## 13. Désinstaller
 1. Désactive puis supprime la tâche planifiée « Openspace · Régisseur (passages) », depuis claude.ai/code ou en le demandant à une discussion.
 2. Archive la discussion du régisseur.
 3. Supprime l'artefact « Openspace ».

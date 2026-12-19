@@ -1,5 +1,9 @@
 # Nouveautés
 
+## 1.2.0
+- La Salle du Conseil : fiches de méthodes par groupe, Conseil sur un sujet (6 groupes au plus), réunion animée, compte rendu avec réponses du propriétaire aux questions ouvertes, diffusion aux participants, « Envoyer à… » pour partager une fiche.
+- Deux pouvoirs : « Tenir les fiches et réunir le Conseil », « Lire les dépôts des projets ».
+
 ## 1.1.0
 - Mes groupes : surveiller, ajouter, modifier, supprimer ; propositions du régisseur ; zone libre (ouvriers du village).
 - Plusieurs villages : 8 thèmes et leurs monuments, 6 cartes au décor vivant, Carte du monde.

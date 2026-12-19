@@ -13,7 +13,7 @@ const srv = http.createServer((q, r) => { const f = path.join(RACINE, decodeURIC
     const p = await b.newPage({ viewport: { width: w, height: h } }); p.on('pageerror', e => erreurs.push(`${w}px : ${e.message}`));
     if (process.env.THREE_LOCAL) await p.route('**/three.min.js', r => r.fulfill({ path: process.env.THREE_LOCAL }));
     await p.goto(url); await p.waitForTimeout(5000);
-    const etapes = [['Suivi', () => document.getElementById('qL') ? document.getElementById('qL').click() : document.getElementById('lst').click()], ['Réglages', () => __os.openSettings()], ['Mes groupes', () => __os.openGroups()], ['Carte du monde', () => __os.openWorld()], ['Galerie', () => __os.openGalerie()], ['Musée', () => __os.vilGo('musee')], ['Retour à Tout', () => __os.vilGo('tout')]];
+    const etapes = [['Suivi', () => document.getElementById('qL') ? document.getElementById('qL').click() : document.getElementById('lst').click()], ['Réglages', () => __os.openSettings()], ['Mes groupes', () => __os.openGroups()], ['Salle du Conseil', () => __os.openConseil()], ['Carte du monde', () => __os.openWorld()], ['Galerie', () => __os.openGalerie()], ['Musée', () => __os.vilGo('musee')], ['Retour à Tout', () => __os.vilGo('tout')]];
     for (const [nom, f] of etapes) { try { await p.evaluate(f); } catch (e) { erreurs.push(`${w}px · ${nom} : ${e.message}`); } await p.waitForTimeout(2500); }
     await p.close();
   }
