@@ -41,6 +41,14 @@ Une discussion Claude Code qui travaille en arrière-plan : elle passe toutes le
 ## Le Musée
 Une carte à part, à côté de « Tout » : une rotonde avec les 6 dernières œuvres, puis une aile par groupe. Il rassemble les artefacts (pages, documents, présentations, tableaux), images et vidéos produits par les discussions. On les ouvre en direct dans la page.
 
+## La Salle du Conseil (nouveau, version 1.2.0)
+- Un bâtiment du village « Tout » : une rotonde à coupole violette avec une table ronde.
+- Chaque groupe a une **fiche de méthodes** (skills, outils et connecteurs, méthode de test, production vidéo et photo, pièges connus), tenue à jour au fil de l'eau par le régisseur ; le client peut y ajouter ses lignes.
+- **Convoquer le Conseil** : un sujet et jusqu'à 6 groupes. Le régisseur lit les fiches à jour et ne réveille un représentant que si sa fiche manque ou a plus de 30 jours : une réunion coûte quelques dizaines de centimes.
+- Les représentants se réunissent environ 5 minutes autour de la table, puis vient le **compte rendu** : bonnes pratiques communes, qui devrait adopter quoi, résumé par groupe, questions ouvertes.
+- Le client **répond aux questions ouvertes dans le compte rendu**, puis **Diffuser aux participants** : ses réponses partent avec, mot pour mot.
+- Rien n'est appliqué tout seul : une méthode passe d'une discussion à une autre seulement avec le bouton « Envoyer à… ».
+
 ## L'installation
 1. Ouvrir une nouvelle session Claude Code sur le dépôt du pack.
 2. Coller ce message :

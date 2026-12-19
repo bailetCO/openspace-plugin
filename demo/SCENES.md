@@ -1,4 +1,4 @@
-# Les 30 scènes de la démo
+# Les 34 scènes de la démo
 
 Ouvre `index.html#scene=<id>&clean=1` (interface masquée). Ajoute `&monde=ile` pour démarrer sur l'Île.
 
@@ -33,4 +33,8 @@ Ouvre `index.html#scene=<id>&clean=1` (interface masquée). Ajoute `&monde=ile` 
 | 27 | `mes-groupes` | Mes groupes |
 | 28 | `pouvoirs-du-regisseur` | Pouvoirs du régisseur |
 | 29 | `le-suivi-lignes-nouveau` | Le Suivi (lignes « nouveau ») |
-| 30 | `retour-au-village-tout` | Retour au village « Tout » |
+| 30 | `la-salle-du-conseil-la-reunion` | La Salle du Conseil · la réunion |
+| 31 | `la-salle-du-conseil-convoquer` | La Salle du Conseil · convoquer |
+| 32 | `le-compte-rendu-et-mes-reponses` | Le compte rendu et mes réponses |
+| 33 | `une-fiche-de-methodes` | Une fiche de méthodes |
+| 34 | `retour-au-village-tout` | Retour au village « Tout » |
