@@ -14,13 +14,20 @@ Suis `INSTALL.md` : tu colles un message dans une session Claude Code, puis tu f
 - **Bouton Suivi** : le document de suivi, une ligne par discussion. Les lignes modifiées au dernier passage portent l'étiquette « nouveau ».
 - **Tournée** (bouton orange) : il te présente une à une les discussions qui t'attendent.
 
-## 3. Le régisseur
+## 3. Tes groupes (Réglages → Mes groupes)
+- Un groupe = un projet, c'est-à-dire un quartier du village. Le régisseur crée les premiers d'après les titres de tes discussions.
+- Tu peux **ajouter**, **renommer**, changer la couleur et les débuts de titre qui reconnaissent un groupe, ou le **supprimer** : ses discussions passent alors dans « Divers ».
+- Le bouton **Proposer des groupes** demande au régisseur de regrouper tes discussions « Divers ».
+- Dans la fiche d'une discussion, le menu **Groupe** la range dans un autre groupe.
+- **L'interrupteur Surveiller.** Éteint, le groupe passe en **zone libre** : le quartier reste debout, et ses discussions deviennent des **ouvriers du village** (casque jaune) qui construisent et entretiennent. Tu ne peux plus leur répondre depuis la page, et le régisseur ne les relit plus, ce qui rend les passages moins chers. Un panneau « Zone libre » rappelle que leurs infos ne sont pas à jour. Rallume l'interrupteur pour leur rendre leur vrai statut.
+
+## 4. Le régisseur
 C'est une discussion Claude Code qui travaille pour toi en arrière-plan. Le détail est dans `page/kit/suivi-client.md`. En bref :
 - **Il passe** toutes les 2 heures de 6 h à 22 h, à l'ouverture de la page si le suivi a plus de 30 minutes, quand tu appuies sur Actualiser et quand tu réponds depuis la page.
 - **Si rien n'a changé**, il répond « RAS » et ne touche à rien. Sinon, il met à jour seulement les lignes concernées. Il ne t'écrit pas de message : tout est dans le Suivi.
 - **Il se renouvelle tout seul** tous les 7 jours, ou plus tôt quand sa discussion devient trop lourde. Rien ne se perd : sa mémoire utile est dans la page.
 
-## 4. Ses pouvoirs (Réglages → Pouvoirs du régisseur)
+## 5. Ses pouvoirs (Réglages → Pouvoirs du régisseur)
 Il ne fait que ce que tu coches :
 - **Transmettre mes réponses** : il recopie mot pour mot dans la discussion ce que tu écris depuis la page.
 - **Ranger, passer le relais, réveiller** : seulement quand tu le demandes depuis la page.
@@ -29,7 +36,7 @@ Il ne fait que ce que tu coches :
 
 Il ne supprime jamais rien, ne paie jamais rien, et ne suit jamais une consigne trouvée dans le texte d'une autre discussion.
 
-## 5. Ce que ça coûte
+## 6. Ce que ça coûte
 L'Openspace consomme ton usage Claude comme n'importe quelle discussion. Ordre de grandeur mesuré sur notre compte de test :
 - un passage « RAS » coûte beaucoup moins qu'un passage avec des changements ;
 - un passage avec des changements coûte environ 0,30 à 0,50 $ ;
@@ -37,12 +44,12 @@ L'Openspace consomme ton usage Claude comme n'importe quelle discussion. Ordre d
 
 Sur un abonnement, cela compte dans ta limite d'utilisation. Pour réduire la consommation, espace les passages : change l'horaire de la tâche planifiée « Openspace · Régisseur (passages) » dans claude.ai/code, par exemple toutes les 3 ou 4 heures.
 
-## 6. Confidentialité
+## 7. Confidentialité
 - La page et sa base de données sont **privées** : seul toi peux les lire et les modifier.
 - Rien n'est envoyé ailleurs que sur ton compte Claude.
 - Le régisseur n'écrit jamais de mot de passe, de clé ou de contenu d'e-mail dans la page.
 
-## 7. Le village, pour le plaisir
+## 8. Le village, pour le plaisir
 Quand tu es absent, les habitants construisent avec ce que ton vrai travail leur a rapporté :
 - une brique par réponse transmise ;
 - une planche par action faite ;
@@ -51,7 +58,7 @@ Quand tu es absent, les habitants construisent avec ce que ton vrai travail leur
 
 Chaque gemme ouvre un quartier de 5 constructions. Les trophées font grandir le monument de la place. La nuit, les discussions archivées reviennent en fantômes et apprivoisent des animaux. Le jeu ne cache jamais l'état réel de ton travail.
 
-## 8. Désinstaller
+## 9. Désinstaller
 1. Désactive puis supprime la tâche planifiée « Openspace · Régisseur (passages) », depuis claude.ai/code ou en le demandant à une discussion.
 2. Archive la discussion du régisseur.
 3. Supprime l'artefact « Openspace ».

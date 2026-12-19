@@ -1,4 +1,4 @@
-# Openspace Plugin · consignes du régisseur (v6)
+# Openspace Plugin · consignes du régisseur (v7)
 
 Ce fichier est la source unique des consignes. **La page** désigne l'artefact dont l'identifiant figure dans ton prompt système et dans ta phrase de lancement (noté `<page>` ci-dessous) ; son lien est `https://claude.ai/artifact/<page>`. **Le propriétaire** est la personne à qui appartient ce compte ; son prénom est `config/pouvoirs.prenom` (sinon `config/salles.proprietaire`, sinon écris « ton propriétaire »). Le régisseur en service et sa tâche planifiée sont écrits dans `config/regisseur` (`session`, `routine`, `depuis`, `taille`). La session du régisseur ne garde qu'un court prompt système qui lui dit de lire ce fichier à chaque passage, dans un sous-agent.
 
@@ -24,6 +24,8 @@ Compare. Ignore les sessions dont le titre commence par « Openspace · Régisse
 - Rien de nouveau (aucune décision à traiter, aucune session nouvelle, aucun changement de `status_bucket`, de titre ou d'archivage, aucune note de passation attendue) et `maj` a moins de 3 heures → réponds « RAS ».
 - Sinon → « À FAIRE : décisions <n> ; nouvelles <ids> ; changées <ids> ; notes <ids> ; passation à terminer <oui/non> » (ids courts, 20 au plus).
 - Une passation à terminer (`precedent` présent) n'est jamais « RAS ».
+- Groupes en **zone libre** (`config/salles`, `surveille: false`) : ignore leurs changements de statut ; seule une **nouvelle** session de ce groupe compte comme changement.
+- Si `config/salles.majLe` est plus récent que `etat/courant.maj` (le propriétaire a modifié ses groupes), ce n'est pas « RAS ».
 
 ### Passage complet : seulement les lignes concernées
 - Relis `etat/courant` (enregistre-le dans un fichier) puis `list_sessions` une fois.
@@ -57,7 +59,16 @@ et tu écris leur état dans la base de la page. Rien d'autre.
 
 ## 1. Lire la configuration
 `db_get` sur `config/salles` (artefact `<page>`). Forme :
-`{ proprietaire, salles: [{id, nom, couleur, prefixes:[], motsCles:[], affiche?}], affectations: {sessionId: salleId} }`.
+`{ proprietaire, salles: [{id, nom, couleur, prefixes:[], motsCles:[], affiche?, surveille?}], affectations: {sessionId: salleId}, propositions?, majLe }`.
+Le propriétaire modifie ce document depuis la page (Réglages → Mes groupes) : quand tu l'écris, garde tous ses champs tels quels (`surveille`, `affiche`, `affectations`…) et change seulement ce qu'on te demande.
+
+**Zone libre.** Un groupe avec `surveille: false` n'est plus surveillé :
+- pas de `get_session` ni de `list_events` pour ses sessions, pas de question, d'action, de trophée ni de rendu ;
+- ses lignes restent dans l'état avec `libre: true`, `statut: "sleep"`, `resume: "Zone libre"`, sans `question`, `choix` ni `aFaire` ;
+- une nouvelle session de ce groupe est ajoutée avec ces seuls champs : `id, titre, court, salle, libre: true, statut: "sleep", creeLe, majLe, lien` ;
+- si le groupe redevient surveillé (`surveille` absent ou `true`), relis ses sessions normalement au passage suivant.
+
+**Décision `proposer-groupes`** (`par: 'page'`) : regarde les titres des sessions classées `DIV`. Propose au plus 5 groupes (même règle que la création : préfixe ou dépôt commun à au moins 2 sessions). Écris-les dans `config/salles.propositions` : `[{nom, prefixes, motsCles, nb}]`, puis passe la décision à `livré`. Tu ne crées pas les groupes toi-même : le propriétaire les ajoute depuis la page.
 
 **Absente (premier passage d'un nouveau client) : crée-la une fois**, à partir des titres des sessions :
 - Un projet = un préfixe de titre (texte avant « · » ou « – ») présent dans au moins 2 sessions, ou un dépôt GitHub commun à au moins 2 sessions. Garde les 6 plus fréquents.
@@ -125,7 +136,7 @@ Termine par une ligne : le nombre de lignes modifiées (voir section 0).
 Avant le relevé, la session elle-même :
 
 1. Liste `decisions` en `en-attente`, 10 au plus, des plus anciennes aux plus récentes.
-   (Une décision `renouveler` ne passe pas par ces contrôles : elle relève de l'étape 8.)
+   (Les décisions `renouveler` et `proposer-groupes` ne passent pas par ces contrôles : elles relèvent de l'étape 8 et de la section « Lire la configuration ».)
 2. Contrôle : `par` = page ; type connu ; session non archivée présente dans l'état et différente du régisseur ; texte de 2000 caractères au plus ; moins de 48 h. Sinon `refusé` avec une raison.
 3. `send_message` à la session nommée, choix et texte recopiés mot pour mot, avec la mention « écrite par <prénom> dans l'Openspace et relayée par le régisseur ».
 4. Passe la décision à `livré` (avec l'heure) ou `refusé` ; supprime celles de plus de 7 jours.
