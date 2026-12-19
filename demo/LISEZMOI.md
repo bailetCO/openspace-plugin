@@ -18,3 +18,7 @@ Exemple : lancer la scène, attendre 6 à 8 secondes que la caméra arrive, puis
 - `captures/` : les 3 gestes de l'installation en 16:9 et 9:16, prénom fictif.
 - `FAITS.md` : la fiche de faits pour les sous-titres.
 - `three.min.js` : three.js r128 (licence MIT, voir `THREE-LICENSE`).
+
+
+## Version anglaise
+Ajoute `lang=en` à l'adresse pour filmer en anglais (interface et projets fictifs traduits) : `index.html#lang=en`, ou avec une scène `index.html#scene=<id>&clean=1&lang=en`.
