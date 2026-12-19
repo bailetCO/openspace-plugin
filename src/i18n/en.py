@@ -96,3 +96,4 @@ EN.update({
 })
 EN["Plus de 4 h sans passage complet : appuie sur Actualiser ; si rien ne bouge, ouvre sa discussion."]="Over 4 h without a full pass: press Refresh; if nothing moves, open its discussion."
 EN.update({"Actions {0}":"To-dos {0}","annexes":"side chats","annexe":"side chat"})
+EN.update({"Village de démonstration · projets fictifs":"Demo village · fictional projects","Lumière : {0}":"Light: {0}","jour":"day","nuit":"night","Tournage":"Filming","Boutique":"Shop","Météo":"Weather","Blog":"Blog","Jeu":"Game"})

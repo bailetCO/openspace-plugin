@@ -1,6 +1,7 @@
 /* ---------- langue de l'interface : français ou anglais ---------- */
 // Le contenu des discussions (titres, résumés, questions) n'est jamais traduit : seulement l'interface.
 let LANG=(navigator.language||'fr').toLowerCase().startsWith('fr')?'fr':'en';
+{const q=(location.hash+'&'+location.search).match(/[#&?]lang=(fr|en)\b/);if(q)LANG=q[1]}
 const EN=new Map(),ENPAT=[];   // remplis par 02-dictionnaire-en.js
 const TR_SKIP=new Set(['SCRIPT','STYLE','CANVAS','TEXTAREA','INPUT','SELECT','CODE','PRE']);
 function LOC(){return LANG==='fr'?'fr-FR':'en-GB'}
