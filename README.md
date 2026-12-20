@@ -20,9 +20,10 @@ Un village 3D vivant pour tes discussions Claude Code, sur téléphone et sur or
 | Styles | Toon cosy | les 5 styles |
 | Ranger, passer le relais, réveiller, archives | – | ✓ |
 | Musée et Galerie, Salle du Conseil, fiches de méthodes | – | ✓ |
-| Objectifs, trophées, monument, constructions, Ménagerie | – | ✓ |
+| Constructions du village et réserve de matériaux | ✓ | ✓ |
+| Objectifs, trophées, monument, Ménagerie | – | ✓ |
 
-Ce dépôt contient l'édition gratuite. Dans la page, les fonctions Pro affichent la vitrine « Openspace Pro ». Le Pro est livré dans un dépôt privé, avec ses mises à jour. Pour passer au Pro, tu remplaces seulement les fichiers de `page/` : ton village, tes groupes et tes réglages sont conservés.
+Ce dépôt contient l'édition gratuite : le code des fonctions Pro n'y figure pas. Dans la page, leurs boutons affichent la vitrine « Openspace Pro ». Le Pro est livré dans un dépôt privé, avec ses mises à jour. Pour passer au Pro, tu remplaces seulement les fichiers de `page/` : ton village, tes groupes et tes réglages sont conservés.
 
 La documentation existe aussi en anglais : `INSTALL.en.md`, `GUIDE.en.md`, `UPDATE.en.md`.
 
@@ -50,8 +51,9 @@ A lively 3D village for your Claude Code sessions, on your phone and on your com
 | Styles | Cosy toon | all 5 styles |
 | Store, hand over, wake up, archives | – | ✓ |
 | Museum and Gallery, Council Room, method sheets | – | ✓ |
-| Goals, trophies, monument, buildings, Menagerie | – | ✓ |
+| Village buildings and materials reserve | ✓ | ✓ |
+| Goals, trophies, monument, Menagerie | – | ✓ |
 
-This repository holds the free edition. In the page, Pro features show the “Openspace Pro” showcase. Pro is delivered in a private repository, with its updates. To upgrade, replace only the files in `page/`: your village, groups and settings are kept.
+This repository holds the free edition: the code of Pro features is not included. In the page, their buttons show the “Openspace Pro” showcase. Pro is delivered in a private repository, with its updates. To upgrade, replace only the files in `page/`: your village, groups and settings are kept.
 
 Openspace Plugin is an independent project. It is neither affiliated with nor endorsed by Anthropic. "Claude" and "Claude Code" refer to Anthropic's products on which it runs.
