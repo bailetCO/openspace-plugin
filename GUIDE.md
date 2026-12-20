@@ -2,6 +2,8 @@
 
 L'Openspace transforme tes discussions Claude Code en un petit village 3D vivant, sur téléphone comme sur ordinateur. Chaque discussion est un habitant. Ses gestes te disent où elle en est : elle t'attend, elle travaille, elle a fini, ou tu as quelque chose à faire de ton côté. Tu peux lui répondre sans quitter le village.
 
+> Ce guide décrit l'édition **Pro**. L'édition gratuite comprend le village « Tout » (Campus, style Toon cosy), le Suivi, les réponses, le régisseur (RAS, santé, renouvellement), 3 groupes, la sauvegarde et les deux langues ; les autres fonctions y affichent la vitrine « Openspace Pro ». Le détail est dans le README.
+
 ## 1. Installation
 Suis `INSTALL.md` : tu colles un message dans une session Claude Code, puis tu fais 3 gestes dans la page. Compte environ 5 minutes.
 

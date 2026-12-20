@@ -2,6 +2,8 @@
 
 Openspace turns your Claude Code sessions into a small, lively 3D village, on your phone as well as on your computer. Each session is a villager. Its gestures tell you where it stands: it's waiting for you, it's working, it's done, or there's something for you to do on your side. You can reply to it without leaving the village.
 
+> This guide describes the **Pro** edition. The free edition includes the “All” village (Campus, Cosy toon style), the Tracker, replies, the steward (RAS, health, renewal), 3 groups, backup and both languages; other features show the “Openspace Pro” showcase there. Details are in the README.
+
 ## 1. Installation
 Follow `INSTALL.en.md`: you paste one message into a Claude Code session, then take 3 steps in the page. It takes about 5 minutes.
 

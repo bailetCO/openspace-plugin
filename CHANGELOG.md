@@ -1,5 +1,9 @@
 # Nouveautés · Changelog
 
+## 1.4.0
+- Deux éditions : **Openspace** (gratuite) et **Openspace Pro** (paiement unique, mises à jour comprises). La version gratuite comprend le village, le Suivi, le régisseur fiable (RAS, santé, renouvellement), les réponses, 3 groupes, la sauvegarde et les deux langues. Dans la version gratuite, les fonctions Pro affichent la vitrine « Openspace Pro ».
+- Two editions: **Openspace** (free) and **Openspace Pro** (one-time payment, updates included). Pro features show the “Openspace Pro” showcase in the free edition.
+
 ## 1.3.0
 - Version anglaise : la page suit la langue du navigateur (français ou anglais) et se change dans Réglages → Langue · Language. Le régisseur écrit ses textes dans cette langue (consignes v11). Documentation en anglais : INSTALL.en.md, GUIDE.en.md, UPDATE.en.md.
 - English version: the page follows the browser language (French or English), switch it in Settings → Langue · Language. The steward writes its texts in that language. English docs: INSTALL.en.md, GUIDE.en.md, UPDATE.en.md.

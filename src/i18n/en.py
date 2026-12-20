@@ -97,3 +97,10 @@ EN.update({
 EN["Plus de 4 h sans passage complet : appuie sur Actualiser ; si rien ne bouge, ouvre sa discussion."]="Over 4 h without a full pass: press Refresh; if nothing moves, open its discussion."
 EN.update({"Actions {0}":"To-dos {0}","annexes":"side chats","annexe":"side chat"})
 EN.update({"Village de démonstration · projets fictifs":"Demo village · fictional projects","Lumière : {0}":"Light: {0}","jour":"day","nuit":"night","Tournage":"Filming","Boutique":"Shop","Météo":"Weather","Blog":"Blog","Jeu":"Game"})
+EN.update({
+"fait partie d’Openspace Pro.":"is part of Openspace Pro.","Débloque tout l’Openspace.":"Unlock the whole Openspace.",
+"Paiement unique, mises à jour comprises. Ton village, tes groupes et tes réglages sont conservés.":"One-time payment, updates included. Your village, groups and settings are kept.",
+"Découvrir Openspace Pro":"Discover Openspace Pro","Bientôt disponible.":"Coming soon.",
+"Groupes illimités et propositions du régisseur":"Unlimited groups and the steward’s suggestions","Jusqu’à 8 villages, Carte du monde, thèmes et monuments":"Up to 8 villages, World map, themes and monuments","L’Île et les 6 cartes au décor vivant":"The Island and the 6 living maps","4 styles en plus : Verre, Plan d’architecte, Figurines en cubes, Papier découpé":"4 more styles: Glass, Architect’s plan, Cube figurines, Paper cut-out","Ranger, passer le relais, réveiller, archives et annexes":"Store, hand over, wake up, archives and side chats","Le Musée et sa Galerie":"The Museum and its Gallery","La Salle du Conseil et les fiches de méthodes":"The Council Room and method sheets","Objectifs, trophées, monument et constructions":"Goals, trophies, monument and buildings","La Ménagerie et le travelling caméra":"The Menagerie and the camera travelling",
+"Galerie du Musée":"Museum gallery","Mes villages":"My villages","Styles":"Styles","L’Île et les cartes":"The Island and the maps","Plus de 3 groupes":"More than 3 groups","Réserve et constructions":"Reserve and buildings",
+})

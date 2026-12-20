@@ -22,7 +22,8 @@ if(!window.THREE){$('load').textContent='La bibliothèque 3D n\'a pas pu se char
 else{
 const V=(x,y,z)=>new THREE.Vector3(x,y,z);
 const cv=$('cv'),ov=$('ov'),stage=$('stage');
-const OS_VERSION='1.3.0';const PHONE=matchMedia('(pointer:coarse)').matches||innerWidth<700;let QUAL=PHONE?'eco':'std';
+const OS_VERSION='1.4.0';const EDITION='gratuit';   // 'pro' ou 'gratuit' : fixé par la construction du pack
+const PHONE=matchMedia('(pointer:coarse)').matches||innerWidth<700;let QUAL=PHONE?'eco':'std';
 const R=new THREE.WebGLRenderer({canvas:cv,antialias:!PHONE});R.setPixelRatio(Math.min(devicePixelRatio,QUAL==='eco'?1:1.5));R.shadowMap.enabled=QUAL!=='eco';R.shadowMap.type=THREE.PCFSoftShadowMap;
 const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,1,.1,600);
 const hemi=new THREE.HemisphereLight(0xfff3e0,0x6a5a7a,.55);scene.add(hemi);
