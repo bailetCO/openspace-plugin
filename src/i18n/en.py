@@ -114,3 +114,23 @@ EN.update({
 "Vidéos et posts prévus, réseau par réseau":"Planned videos and posts, network by network","Le planning des publications, réseau par réseau":"The posting schedule, network by network",
 "{0} {1} : « {2} » est à publier dans {3} min (à la main).":"{0} {1}: “{2}” is due in {3} min (by hand).",
 })
+EN.update({
+"Programmation demandée au régisseur":"Scheduling requested from the steward","Programmée dans vidIQ":"Scheduled in vidIQ","Programmation non faite":"Not scheduled","heure proposée":"suggested time",
+"Fixe la date et l’heure : le bouton « Programmer la publication automatique » apparaîtra.":"Set the date and time: the “Schedule automatic posting” button will appear.",
+"Programmer la publication automatique":"Schedule automatic posting","Autoriser mon compte":"Authorise my account","lien à usage unique, valable peu de temps":"single-use link, valid for a short time","Reconnecter mon compte":"Reconnect my account","Relier mon compte":"Connect my account","à vidIQ":"to vidIQ","pour pouvoir programmer automatiquement":"to schedule automatic posting",
+"Exemple : sans la base, rien n'est envoyé.":"Example: without the database, nothing is sent.",
+"Coche d’abord « Tenir le planning des publications » dans Réglages → Pouvoirs du régisseur.":"First tick “Keep the posting schedule” in Settings → Steward powers.",
+"Demande envoyée : le régisseur prépare le lien d’autorisation, il apparaîtra ici.":"Request sent: the steward is preparing the authorisation link, it will appear here.",
+"Coche d’abord le pouvoir « Programmer mes publications (vidIQ) » dans Réglages → Pouvoirs du régisseur, puis confirme-le.":"First tick the “Schedule my posts (vidIQ)” power in Settings → Steward powers, then confirm it.",
+"Réglages":"Settings","Réglages TikTok (ton choix)":"TikTok settings (your choice)","Qui peut voir":"Who can watch","Tout le monde":"Everyone","Mes abonnés":"My followers","Mes amis":"My friends","Moi seulement":"Only me","Autoriser les commentaires":"Allow comments","J’accepte la confirmation d’utilisation de la musique de TikTok":"I accept TikTok’s music usage confirmation",
+"Réglages YouTube (ton choix)":"YouTube settings (your choice)","Titre de la vidéo":"Video title","Visibilité à l’heure choisie":"Visibility at the chosen time","Publique":"Public","Privée":"Private","Ajouter l’étiquette « IA » d’Instagram":"Add Instagram’s “AI info” label",
+"média(s)":"media","Aucun lien de vidéo ou d’image : ajoute-le avec « Modifier ».":"No video or image link: add it with “Edit”.",
+"Le régisseur prépare le brouillon dans vidIQ avec exactement ces éléments, puis le programme. Si vidIQ change quoi que ce soit (heure, refus), il ne programme pas et te le dit ici.":"The steward prepares the draft in vidIQ with exactly these elements, then schedules it. If vidIQ changes anything (time, refusal), it doesn’t schedule and tells you here.",
+"Coût vidIQ":"vidIQ cost","crédits":"credits","le texte contient un lien":"the text contains a link","Gratuit sur ce réseau.":"Free on this network.","Choisis une heure au moins 10 minutes plus tard.":"Pick a time at least 10 minutes from now.","Je confirme : programmer sur":"I confirm: schedule on",
+"Choisis qui peut voir et accepte la confirmation musique.":"Choose who can watch and accept the music confirmation.","Donne un titre et choisis la visibilité.":"Give a title and choose the visibility.","Appuie encore pour confirmer":"Tap again to confirm",
+"Programmation demandée : le régisseur s’en occupe à son prochain passage.":"Scheduling requested: the steward will handle it on its next pass.",
+"Comptes reliés à vidIQ":"Accounts connected to vidIQ","Autoriser":"Authorise","Reconnecter":"Reconnect","Relier":"Connect",
+"Relier un compte permet de programmer la publication automatique depuis la fiche. Pinterest, Snapchat, LinkedIn et WhatsApp ne se programment pas avec vidIQ : publie-les depuis leur appli.":"Connecting an account lets you schedule automatic posting from the card. Pinterest, Snapchat, LinkedIn and WhatsApp can’t be scheduled with vidIQ: post them from their app.",
+"Programmer mes publications (vidIQ)":"Schedule my posts (vidIQ)",
+"Seulement quand tu appuies sur « Programmer la publication automatique » et confirmes : il prépare le brouillon dans vidIQ avec exactement ce que tu as validé, puis le programme. Les posts X coûtent des crédits vidIQ (5, ou 40 avec un lien). Il ne publie jamais rien d’autre.":"Only when you press “Schedule automatic posting” and confirm: it prepares the draft in vidIQ with exactly what you approved, then schedules it. X posts cost vidIQ credits (5, or 40 with a link). It never publishes anything else.",
+})

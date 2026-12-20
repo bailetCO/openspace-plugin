@@ -22,6 +22,7 @@ Un village 3D vivant pour tes discussions Claude Code, sur téléphone et sur or
 | Musée et Galerie, Salle du Conseil, fiches de méthodes | – | ✓ |
 | Constructions du village et réserve de matériaux | ✓ | ✓ |
 | Objectifs, trophées, monument, Ménagerie | – | ✓ |
+| Publications : planning réseau par réseau, programmation automatique via vidIQ (sur confirmation) | – | ✓ |
 
 Ce dépôt contient l'édition gratuite : le code des fonctions Pro n'y figure pas. Dans la page, leurs boutons affichent la vitrine « Openspace Pro ». Le Pro est livré dans un dépôt privé, avec ses mises à jour. Pour passer au Pro, tu remplaces seulement les fichiers de `page/` : ton village, tes groupes et tes réglages sont conservés.
 
@@ -53,6 +54,7 @@ A lively 3D village for your Claude Code sessions, on your phone and on your com
 | Museum and Gallery, Council Room, method sheets | – | ✓ |
 | Village buildings and materials reserve | ✓ | ✓ |
 | Goals, trophies, monument, Menagerie | – | ✓ |
+| Posts: schedule network by network, automatic posting via vidIQ (on confirmation) | – | ✓ |
 
 This repository holds the free edition: the code of Pro features is not included. In the page, their buttons show the “Openspace Pro” showcase. Pro is delivered in a private repository, with its updates. To upgrade, replace only the files in `page/`: your village, groups and settings are kept.
 
