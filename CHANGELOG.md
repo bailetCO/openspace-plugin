@@ -1,5 +1,9 @@
 # Nouveautés · Changelog
 
+## 1.5.0
+- **Publications** (Pro) : le planning des vidéos et des posts, réseau par réseau (12 réseaux). Colonnes « En stock », « Programmé », « Publié », ruban de la semaine, pastilles d'état par réseau, légende à copier par réseau avec compteur de caractères, liens de téléchargement (avec alerte d'expiration), boutons pour ouvrir tes outils, case « Déjà publiée ». Une colonne d'affichage sur la place montre les prochaines sorties ; des rappels arrivent sur la place. Le régisseur (pouvoir « Tenir le planning des publications », étape 11) le remplit depuis vidIQ et les artefacts indiqués, sans jamais publier.
+- **Posts** (Pro): the posting schedule for videos and posts, network by network, filled by the steward from vidIQ and your artifacts. It never publishes anything.
+
 ## 1.4.0
 - Deux éditions : **Openspace** (gratuite) et **Openspace Pro** (paiement unique, mises à jour comprises). La version gratuite comprend le village, le Suivi, le régisseur fiable (RAS, santé, renouvellement), les réponses, 3 groupes, la sauvegarde et les deux langues. L'édition gratuite est construite sans le code des fonctions Pro (fichiers et zones retirés à la construction) ; leurs boutons affichent la vitrine « Openspace Pro ». Les consignes du régisseur de l'édition gratuite n'ont pas les étapes Pro.
 - Two editions: **Openspace** (free) and **Openspace Pro** (one-time payment, updates included). The free edition is built without the Pro code; Pro buttons show the “Openspace Pro” showcase.
